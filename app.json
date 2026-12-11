@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "paisa_play",
+    "slug": "paisa_play",
+    "jsEngine": "jsc",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "com.paisaplay.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-6991108898769743~4357994391"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "24210f50-0f51-4f8d-95e1-f7f8f4ace368"
+      }
+    }
+  }
+}
