@@ -11,7 +11,16 @@ jobs:
         with:
           node-version: 20
           cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: android-actions/setup-android@v3
       - run: npm install
-      - run: npx eas-cli build --platform android --profile preview --non-interactive --no-wait
+      - run: npx eas-cli build --local --platform android --profile preview --non-interactive --output ./app-release.apk
         env:
           EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Paisa-Play-APK
+          path: ./app-release.apk
